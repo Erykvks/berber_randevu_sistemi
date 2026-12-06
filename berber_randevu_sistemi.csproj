@@ -104,7 +104,15 @@
     <Compile Include="Model\Randevu.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Repository\BerberRepository.cs" />
+    <Compile Include="Repository\HizmetRepository.cs" />
+    <Compile Include="Repository\MusteriRepository.cs" />
+    <Compile Include="Repository\RandevuRepository.cs" />
     <Compile Include="Repository\VeritabaniBaglantisi.cs" />
+    <Compile Include="Validator\BerberValidator.cs" />
+    <Compile Include="Validator\HizmetValidator.cs" />
+    <Compile Include="Validator\MusteriValidator.cs" />
+    <Compile Include="Validator\RandevuValidator.cs" />
     <EmbeddedResource Include="Formlar\Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
     </EmbeddedResource>
@@ -133,7 +141,6 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Service\" />
-    <Folder Include="Validator\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
