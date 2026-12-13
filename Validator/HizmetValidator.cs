@@ -1,12 +1,28 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using berber_randevu_sistemi.Model;
 
 namespace berber_randevu_sistemi.Validator
 {
-    internal class HizmetValidator
+    public class HizmetValidator
     {
+        public string Dogrula(Hizmet hizmet)
+        {
+            if (string.IsNullOrWhiteSpace(hizmet.HizmetAdi))
+            {
+                return "Hizmet adı boş bırakılamaz.";
+            }
+
+            if (hizmet.SureDakika <= 0)
+            {
+                return "Hizmet süresi 0 dakikadan büyük olmalıdır.";
+            }
+
+            if (hizmet.Ucret <= 0)
+            {
+                return "Hizmet ücreti 0'dan büyük olmalıdır.";
+            }
+
+            return "";
+        }
     }
 }

@@ -6,6 +6,6 @@ namespace berber_randevu_sistemi.Model
     {
         public int Id { get; set; }
         public string AdSoyad { get; set; }
-        public bool AktifMi { get; set; }
+        public bool Aktif { get; set; }
     }
 }

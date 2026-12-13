@@ -92,11 +92,35 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Formlar\BerberForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\BerberForm.Designer.cs">
+      <DependentUpon>BerberForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Formlar\Form1.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Formlar\Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formlar\HizmetForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\HizmetForm.Designer.cs">
+      <DependentUpon>HizmetForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formlar\MusteriForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\MusteriForm.Designer.cs">
+      <DependentUpon>MusteriForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Formlar\RandevuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formlar\RandevuForm.Designer.cs">
+      <DependentUpon>RandevuForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Model\Berber.cs" />
     <Compile Include="Model\Hizmet.cs" />
@@ -109,6 +133,10 @@
     <Compile Include="Repository\MusteriRepository.cs" />
     <Compile Include="Repository\RandevuRepository.cs" />
     <Compile Include="Repository\VeritabaniBaglantisi.cs" />
+    <Compile Include="Service\BerberService.cs" />
+    <Compile Include="Service\HizmetService.cs" />
+    <Compile Include="Service\MusteriService.cs" />
+    <Compile Include="Service\RandevuService.cs" />
     <Compile Include="Validator\BerberValidator.cs" />
     <Compile Include="Validator\HizmetValidator.cs" />
     <Compile Include="Validator\MusteriValidator.cs" />
@@ -139,8 +167,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Service\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -1,14 +1,7 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace berber_randevu_sistemi
+namespace berber_randevu_sistemi.Formlar
 {
     public partial class Form1 : Form
     {
@@ -19,7 +12,36 @@ namespace berber_randevu_sistemi
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            lblTarih.Text = DateTime.Now.ToString("dd MMMM yyyy, dddd");
+        }
 
+        private void btnRandevular_Click(object sender, EventArgs e)
+        {
+            RandevuForm frm = new RandevuForm();
+            frm.ShowDialog();
+        }
+
+        private void btnMusteriler_Click(object sender, EventArgs e)
+        {
+            MusteriForm frm = new MusteriForm();
+            frm.ShowDialog();
+        }
+
+        private void btnBerberler_Click(object sender, EventArgs e)
+        {
+            BerberForm frm = new BerberForm();
+            frm.ShowDialog();
+        }
+
+        private void btnHizmetler_Click(object sender, EventArgs e)
+        {
+            HizmetForm frm = new HizmetForm();
+            frm.ShowDialog();
+        }
+
+        private void btnCikis_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
         }
     }
 }
